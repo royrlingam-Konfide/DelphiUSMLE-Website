@@ -130,7 +130,7 @@
   .form-header p { color: var(--gray); font-size: 0.95rem; }
   .form-box { background: var(--white); border-radius: 20px; padding: 48px; box-shadow: 0 4px 32px rgba(13,43,85,0.08); border: 1px solid var(--border); }
   .form-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; background: #e7eef8; border: 1px solid var(--border); border-radius: 18px; padding: 8px; margin: 0 auto 32px; }
-  .form-tab { appearance: none; border: none; cursor: pointer; background: transparent; color: var(--navy); font-family: 'Montserrat', sans-serif; font-size: 0.82rem; font-weight: 800; letter-spacing: 0.01em; padding: 14px 16px; border-radius: 12px; transition: background 0.2s, color 0.2s, box-shadow 0.2s; }
+  .form-tab { appearance: none; border: none; cursor: pointer; background: transparent; color: var(--navy); font-family: 'Montserrat', sans-serif; font-size: 0.82rem; font-weight: 800; letter-spacing: 0.01em; line-height: 1.35; padding: 14px 16px; border-radius: 12px; white-space: normal; transition: background 0.2s, color 0.2s, box-shadow 0.2s; }
   .form-tab:hover { background: rgba(255,255,255,0.7); }
   .form-tab.active { background: var(--navy); color: var(--white); box-shadow: 0 8px 24px rgba(13,43,85,0.18); }
   .form-tab.active.demo { background: var(--gold); color: var(--navy); box-shadow: 0 8px 24px rgba(245,166,35,0.28); }
@@ -265,11 +265,11 @@ src="https://www.facebook.com/tr?id=4689854587895817&ev=PageView&noscript=1"
 <!-- HERO -->
 <div class="page-hero">
   <div class="page-hero-inner">
-    <div class="hero-tag">Free Live Demo · Enrollment Open</div>
+    <div class="hero-tag">Free Live Comp Retake Strategy Session · Enrollment Open</div>
     <h1>Pass Comp <span>on Your First Try.</span></h1>
-    <p>Request a free demo to experience Dr. Roy's teaching style, or complete full registration and he will personally reach out to confirm your spot.</p>
+    <p>Join Dr. Roy Lingam for a free live Comp Retake Strategy Session on Zoom, request a 1-on-1 Free Demo, or complete full registration and he will personally reach out to confirm your spot.</p>
     <div class="hero-actions">
-      <a href="#demo" class="hero-btn gold" data-enroll-tab="demo" data-track="free_demo">Request a Free Live Demo</a>
+      <a href="#demo" class="hero-btn gold" data-enroll-tab="demo" data-track="free_demo">Free Live Comp Retake Strategy Session</a>
       <a href="#register" class="hero-btn outline" data-enroll-tab="register" data-track="enroll">Complete Full Registration</a>
     </div>
   </div>
@@ -320,7 +320,7 @@ src="https://www.facebook.com/tr?id=4689854587895817&ev=PageView&noscript=1"
 <section class="form-section" id="demo">
   <div class="form-section-inner">
     <div class="form-tabs reveal" role="tablist" aria-label="Choose a request type">
-      <button type="button" class="form-tab demo" id="tab-demo" role="tab" aria-controls="panel-demo" aria-selected="false" data-enroll-tab="demo" data-track="free_demo">Request a Free Live Demo</button>
+      <button type="button" class="form-tab demo" id="tab-demo" role="tab" aria-controls="panel-demo" aria-selected="false" data-enroll-tab="demo" data-track="free_demo">Free Live Comp Retake Strategy Session</button>
       <button type="button" class="form-tab active" id="tab-register" role="tab" aria-controls="panel-register" aria-selected="true" data-enroll-tab="register" data-track="enroll">Complete Full Registration</button>
     </div>
     <div class="form-header reveal">
@@ -341,10 +341,10 @@ src="https://www.facebook.com/tr?id=4689854587895817&ev=PageView&noscript=1"
 <section style="background:var(--navy);padding:72px 0;text-align:center;position:relative;overflow:hidden;">
   <div style="position:absolute;inset:0;background:radial-gradient(ellipse at 50% 0%,rgba(245,166,35,0.1) 0%,transparent 60%);pointer-events:none;"></div>
   <div style="position:relative;z-index:1;max-width:680px;margin:0 auto;padding:0 24px;">
-    <div style="display:inline-block;font-family:'Montserrat',sans-serif;font-size:0.7rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold);background:rgba(245,166,35,0.12);border:1px solid rgba(245,166,35,0.25);border-radius:100px;padding:5px 16px;margin-bottom:20px;">Step 2 of 2</div>
+    <div id="after-submit-kicker" style="display:inline-block;font-family:'Montserrat',sans-serif;font-size:0.7rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold);background:rgba(245,166,35,0.12);border:1px solid rgba(245,166,35,0.25);border-radius:100px;padding:5px 16px;margin-bottom:20px;">Step 2 of 2</div>
     <div style="font-size:2.8rem;margin-bottom:16px;">🎓</div>
     <h2 class="reveal" style="font-family:'Montserrat',sans-serif;font-size:clamp(1.6rem,3.5vw,2.2rem);font-weight:800;color:var(--white);line-height:1.2;letter-spacing:-0.02em;margin-bottom:16px;">What Happens <span style="color:var(--gold);">After You Submit</span></h2>
-    <p class="reveal" style="font-size:1rem;color:rgba(255,255,255,0.7);line-height:1.8;margin-bottom:40px;">Dr. Roy Lingam or a member of the Delphi team will personally reach out to you within <strong style="color:var(--white);">24 to 48 hours</strong> to confirm your enrollment, answer any questions, and walk you through your next steps.</p>
+    <p class="reveal" id="after-submit-copy" style="font-size:1rem;color:rgba(255,255,255,0.7);line-height:1.8;margin-bottom:40px;">Dr. Roy Lingam or a member of the Delphi team will personally reach out to you within <strong style="color:var(--white);">24 to 48 hours</strong> to confirm your enrollment, answer any questions, and walk you through your next steps.</p>
     <div class="reveal" style="display:flex;justify-content:center;gap:20px;flex-wrap:wrap;">
       <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:16px;padding:20px 28px;text-align:center;min-width:150px;">
         <div style="font-size:1.5rem;margin-bottom:8px;">📧</div>
@@ -358,8 +358,8 @@ src="https://www.facebook.com/tr?id=4689854587895817&ev=PageView&noscript=1"
       </div>
       <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:16px;padding:20px 28px;text-align:center;min-width:150px;">
         <div style="font-size:1.5rem;margin-bottom:8px;">⏱️</div>
-        <div style="font-family:'Montserrat',sans-serif;font-size:0.75rem;font-weight:700;color:var(--gold);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:4px;">Response Time</div>
-        <div style="font-size:0.82rem;color:rgba(255,255,255,0.65);">Within 24–48 Hours</div>
+        <div id="after-submit-meta-label" style="font-family:'Montserrat',sans-serif;font-size:0.75rem;font-weight:700;color:var(--gold);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:4px;">Response Time</div>
+        <div id="after-submit-meta-value" style="font-size:0.82rem;color:rgba(255,255,255,0.65);">Within 24–48 Hours</div>
       </div>
     </div>
   </div>
@@ -444,6 +444,10 @@ src="https://www.facebook.com/tr?id=4689854587895817&ev=PageView&noscript=1"
     var kicker = document.getElementById('form-kicker');
     var heading = document.getElementById('form-heading');
     var subheading = document.getElementById('form-subheading');
+    var afterKicker = document.getElementById('after-submit-kicker');
+    var afterCopy = document.getElementById('after-submit-copy');
+    var afterMetaLabel = document.getElementById('after-submit-meta-label');
+    var afterMetaValue = document.getElementById('after-submit-meta-value');
 
     demoTab.classList.toggle('active', isDemo);
     registerTab.classList.toggle('active', !isDemo);
@@ -455,13 +459,21 @@ src="https://www.facebook.com/tr?id=4689854587895817&ev=PageView&noscript=1"
     if (isDemo) {
       kicker.textContent = 'Free · No Commitment';
       kicker.className = 'form-kicker demo';
-      heading.textContent = 'Request a Free Live Demo';
-      subheading.textContent = 'Share a few details and we will schedule a free live session so you can experience Dr. Roy\'s teaching style.';
+      heading.textContent = 'Free Live Comp Retake Strategy Session';
+      subheading.textContent = 'Join Dr. Roy Lingam live on Zoom on Thursday, Dec 24 or Monday, Dec 28 at 10:00 AM CST, or request a 1-on-1 Free Demo. Your Zoom link is emailed automatically as soon as you submit.';
+      afterKicker.textContent = 'You\'re all set';
+      afterCopy.innerHTML = 'Your Zoom link is emailed automatically as soon as you submit. If you requested a 1-on-1 Free Demo instead, Dr. Roy or a member of the Delphi team will reach out to schedule a time that works for you.';
+      afterMetaLabel.textContent = 'Zoom Link';
+      afterMetaValue.textContent = 'Emailed automatically';
     } else {
       kicker.textContent = 'Step 1 of 2';
       kicker.className = 'form-kicker register';
       heading.textContent = 'Complete Your Registration';
       subheading.textContent = 'Fill out the form below — Dr. Roy will personally reach out within 24–48 hours to confirm your spot and walk you through next steps.';
+      afterKicker.textContent = 'Step 2 of 2';
+      afterCopy.innerHTML = 'Dr. Roy Lingam or a member of the Delphi team will personally reach out to you within <strong style="color:var(--white);">24 to 48 hours</strong> to confirm your enrollment, answer any questions, and walk you through your next steps.';
+      afterMetaLabel.textContent = 'Response Time';
+      afterMetaValue.textContent = 'Within 24–48 Hours';
     }
 
     loadJotform(isDemo ? 'demo' : 'register');
